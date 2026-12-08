@@ -6,7 +6,7 @@ During medical emergencies, immediate action is critical. However, many people l
 ## Solution
 Pratham-Chikitse is a comprehensive first aid companion app that provides clear, step-by-step instructions for common emergencies. By offering bilingual support (English and Kannada) and a built-in hospital finder, the app empowers users to provide immediate assistance and find professional medical help efficiently.
 
-## Features
+## Features.
 - **Interactive First Aid Guides**: Step-by-step instructions for choking, burns, snake bites, fractures, and heart attacks.
 - **Bilingual Support**: Guides are provided in both English and Kannada to reach a wider audience.
 - **Hospital Finder**: Quick access to locate nearby medical facilities.

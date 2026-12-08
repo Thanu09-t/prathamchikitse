@@ -25,7 +25,7 @@ Pratham-Chikitse is a comprehensive first aid companion app that provides clear,
 4. Run on emulator or Android device.
 
 
-## Future Improvements
+## Future Improvements.
 - **Direct Emergency Calling**: One-tap calling to local emergency services.
 - **Offline Mode**: Access to first aid guides without an internet connection.
 - **Voice Instructions**: Audio-guided steps for hands-free assistance.

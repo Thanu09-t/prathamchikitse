@@ -18,7 +18,7 @@ Pratham-Chikitse is a comprehensive first aid companion app that provides clear,
 - **XML / View Binding**: Modern UI layouts and type-safe view interaction.
 - **Material Design**: Consistent and intuitive user interface components.
 
-## How to Run
+## How to Run.
 1. Clone the repository.
 2. Open in Android Studio.
 3. Sync Gradle.

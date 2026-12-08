@@ -1,6 +1,6 @@
 # Pratham-Chikitse
 
-## Problem Statement
+## Problem Statement.
 During medical emergencies, immediate action is critical. However, many people lack basic first aid knowledge or may panic, forgetting what to do. Additionally, finding the nearest hospital quickly in an unfamiliar location can be a challenge, wasting precious time.
 
 ## Solution

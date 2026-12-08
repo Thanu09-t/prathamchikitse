@@ -12,7 +12,7 @@ Pratham-Chikitse is a comprehensive first aid companion app that provides clear,
 - **Hospital Finder**: Quick access to locate nearby medical facilities.
 - **Emergency UI**: Simple, card-based interface for quick navigation during high-stress situations.
 
-## Tech Stack
+## Tech Stack.
 - **Kotlin**: Core logic and activity management.
 - **Android Studio**: Official IDE for development.
 - **XML / View Binding**: Modern UI layouts and type-safe view interaction.

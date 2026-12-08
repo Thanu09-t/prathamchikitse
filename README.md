@@ -33,7 +33,7 @@ Pratham-Chikitse is a comprehensive first aid companion app that provides clear,
 #### Live Demo APK
 https://drive.google.com/file/d/1zoy9uGC-pKYGAEVobNzIMhjqMNJYqYMQ/view?usp=sharing
 
-- ##structure.
+- ##structure
   PrathamChikitse/
 │
 ├── app/
